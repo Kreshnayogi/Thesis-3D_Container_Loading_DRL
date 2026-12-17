@@ -1,0 +1,133 @@
+2026-07-07 02:43:34 - Training on Apple MPS (M-series GPU)
+2026-07-07 02:43:34 - === Training session started | Device: Apple MPS (M-series GPU) ===
+2026-07-07 02:43:35 - Traceback (most recent call last):
+2026-07-07 02:43:35 - Traceback (most recent call last):
+2026-07-07 02:43:35 -   File "/Users/kreshnayogi/Desktop/Skrips/Proposed_Method/train.py", line 798, in <module>
+2026-07-07 02:43:35 -   File "/Users/kreshnayogi/Desktop/Skrips/Proposed_Method/train.py", line 798, in <module>
+        2026-07-07 02:43:35 - train_ppo(env_params, policy_net, value_net,2026-07-07 02:43:35 - train_ppo(env_params, policy_net, value_net,
+
+2026-07-07 02:43:35 -   File "/Users/kreshnayogi/Desktop/Skrips/Proposed_Method/train.py", line 452, in train_ppo
+2026-07-07 02:43:35 -   File "/Users/kreshnayogi/Desktop/Skrips/Proposed_Method/train.py", line 452, in train_ppo
+        2026-07-07 02:43:35 - policy_optimizer = optim.Adam(policy_net.parameters(), lr=3e-5)2026-07-07 02:43:35 - policy_optimizer = optim.Adam(policy_net.parameters(), lr=3e-5)
+
+                                              2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/optim/adam.py", line 100, in __init__
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/optim/adam.py", line 100, in __init__
+        2026-07-07 02:43:35 - super().__init__(params, defaults)2026-07-07 02:43:35 - super().__init__(params, defaults)
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/optim/optimizer.py", line 369, in __init__
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/optim/optimizer.py", line 369, in __init__
+        2026-07-07 02:43:35 - self.add_param_group(cast(dict, param_group))2026-07-07 02:43:35 - self.add_param_group(cast(dict, param_group))
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_compile.py", line 46, in inner
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_compile.py", line 46, in inner
+        2026-07-07 02:43:35 - import torch._dynamo2026-07-07 02:43:35 - import torch._dynamo
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/__init__.py", line 13, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/__init__.py", line 13, in <module>
+        2026-07-07 02:43:35 - from . import config, convert_frame, eval_frame, resume_execution2026-07-07 02:43:35 - from . import config, convert_frame, eval_frame, resume_execution
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 52, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 52, in <module>
+        2026-07-07 02:43:35 - from torch._dynamo.symbolic_convert import TensorifyState2026-07-07 02:43:35 - from torch._dynamo.symbolic_convert import TensorifyState
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 57, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/symbolic_convert.py", line 57, in <module>
+        2026-07-07 02:43:35 - from . import (2026-07-07 02:43:35 - from . import (
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/trace_rules.py", line 32, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/trace_rules.py", line 32, in <module>
+        2026-07-07 02:43:35 - from .variables import (2026-07-07 02:43:35 - from .variables import (
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/__init__.py", line 19, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/__init__.py", line 19, in <module>
+        2026-07-07 02:43:35 - from .base import VariableTracker2026-07-07 02:43:35 - from .base import VariableTracker
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/base.py", line 581, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/base.py", line 581, in <module>
+        2026-07-07 02:43:35 - from . import builder2026-07-07 02:43:35 - from . import builder
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/builder.py", line 241, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/builder.py", line 241, in <module>
+        2026-07-07 02:43:35 - from .torch import (2026-07-07 02:43:35 - from .torch import (
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/torch.py", line 175, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/_dynamo/variables/torch.py", line 175, in <module>
+        2026-07-07 02:43:35 - torch.onnx.is_in_onnx_export: False,2026-07-07 02:43:35 - torch.onnx.is_in_onnx_export: False,
+
+        2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/__init__.py", line 2686, in __getattr__
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/__init__.py", line 2686, in __getattr__
+        2026-07-07 02:43:35 - return importlib.import_module(f".{name}", __name__)2026-07-07 02:43:35 - return importlib.import_module(f".{name}", __name__)
+
+                      2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/importlib/__init__.py", line 90, in import_module
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/importlib/__init__.py", line 90, in import_module
+        2026-07-07 02:43:35 - return _bootstrap._gcd_import(name[level:], package, level)2026-07-07 02:43:35 - return _bootstrap._gcd_import(name[level:], package, level)
+
+                      2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^2026-07-07 02:43:35 - ^
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/__init__.py", line 100, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/__init__.py", line 100, in <module>
+        2026-07-07 02:43:35 - from ._internal._exporter_legacy import (  # usort: skip. needs to be last to avoid circular import2026-07-07 02:43:35 - from ._internal._exporter_legacy import (  # usort: skip. needs to be last to avoid circular import
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/_exporter_legacy.py", line 34, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/_exporter_legacy.py", line 34, in <module>
+        2026-07-07 02:43:35 - from torch.onnx._internal.fx import (2026-07-07 02:43:35 - from torch.onnx._internal.fx import (
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/fx/__init__.py", line 1, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/fx/__init__.py", line 1, in <module>
+        2026-07-07 02:43:35 - from .patcher import ONNXTorchPatcher2026-07-07 02:43:35 - from .patcher import ONNXTorchPatcher
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/fx/patcher.py", line 27, in <module>
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/fx/patcher.py", line 27, in <module>
+        2026-07-07 02:43:35 - class ONNXTorchPatcher:2026-07-07 02:43:35 - class ONNXTorchPatcher:
+
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/fx/patcher.py", line 27, in ONNXTorchPatcher
+2026-07-07 02:43:35 -   File "/opt/anaconda3/lib/python3.12/site-packages/torch/onnx/_internal/fx/patcher.py", line 27, in ONNXTorchPatcher
+        2026-07-07 02:43:35 - class ONNXTorchPatcher:2026-07-07 02:43:35 - class ONNXTorchPatcher:
+
+        
+
+2026-07-07 02:43:35 - KeyboardInterrupt2026-07-07 02:43:35 - KeyboardInterrupt
+
+2026-07-07 02:43:52 - Training on Apple MPS (M-series GPU)
+2026-07-07 02:43:52 - === Training session started | Device: Apple MPS (M-series GPU) ===
+2026-07-07 02:43:54 -   -> Families in batch: 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2
+2026-07-07 02:43:54 -   -> Items in batch: 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10
+2026-07-07 02:43:54 -   -> Penalty Weights Model Type 5: phi_cost=1.0, phi_fam=5.0, phi_bal=10.0, phi_drop=10.0, strict_family_mask=True
+2026-07-07 02:43:54 -   -> Collecting 16 instances in parallel batch...
+2026-07-07 02:44:06 -   [Step 1] GPU Dispatch (16 envs)...
+2026-07-07 02:44:08 -   [Step 1] CPU Physics (16 envs)... 
+2026-07-07 02:44:09 -   [Step 1] GPU Value Update...           
+2026-07-07 02:44:09 -   [Step 2] GPU Dispatch (16 envs)...
+2026-07-07 02:44:10 -   [Step 2] CPU Physics (16 envs)... 
+2026-07-07 02:44:11 -   [Step 2] GPU Value Update...           
+2026-07-07 02:44:11 -   [Step 3] GPU Dispatch (16 envs)...
+2026-07-07 02:44:12 -   [Step 3] CPU Physics (16 envs)... 
+2026-07-07 02:44:12 -   [Step 3] GPU Value Update...           
+2026-07-07 02:44:13 -   [Step 4] GPU Dispatch (16 envs)...
+2026-07-07 02:44:13 -   [Step 4] CPU Physics (16 envs)... 
+2026-07-07 02:44:14 -   [Step 4] GPU Value Update...           
+2026-07-07 02:44:14 -   [Step 5] GPU Dispatch (16 envs)...
+2026-07-07 02:44:14 -   [Step 5] CPU Physics (16 envs)... 
+2026-07-07 02:44:15 -   [Step 5] GPU Value Update...           
+2026-07-07 02:44:15 -   [Step 6] GPU Dispatch (16 envs)...
+2026-07-07 02:44:15 -   [Step 6] CPU Physics (16 envs)... 
+2026-07-07 02:44:16 -   [Step 6] GPU Value Update...           
+2026-07-07 02:44:16 -   [Step 7] GPU Dispatch (16 envs)...
+2026-07-07 02:44:17 -   [Step 7] CPU Physics (16 envs)... 
+2026-07-07 02:44:17 -   [Step 7] GPU Value Update...           
+2026-07-07 02:44:17 -   [Step 8] GPU Dispatch (16 envs)...
+2026-07-07 02:44:17 -   [Step 8] CPU Physics (16 envs)... 
+2026-07-07 02:44:18 -   [Step 8] GPU Value Update...           
+2026-07-07 02:44:18 -   [Step 9] GPU Dispatch (16 envs)...
+2026-07-07 02:44:18 -   [Step 9] CPU Physics (16 envs)... 
+2026-07-07 02:44:18 -   [Step 9] GPU Value Update...           
+2026-07-07 02:44:18 -   [Step 10] GPU Dispatch (16 envs)...
+2026-07-07 02:44:19 -   [Step 10] CPU Physics (16 envs)... 
+2026-07-07 02:44:19 -   [Step 10] GPU Value Update...           
+2026-07-07 02:44:19 -   -> Finished Parallel Collection | Instances: 16

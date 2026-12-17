@@ -1,0 +1,9 @@
+{
+  "num_instances_tested": 1000,
+  "avg_total_reward": -16.8085938496325,
+  "avg_inference_time_sec": 21.670724105358122,
+  "avg_container_cost": 3.128,
+  "avg_family_unity_score": 0.8823441166321602,
+  "avg_family_utilization_ratio": 0.6270339648268783,
+  "avg_load_balance_deviation": 0.39145506838533073
+}
