@@ -1,0 +1,3 @@
+instance_id,total_reward,num_steps,inference_time_sec,container_cost,family_unity_score,family_utilization_ratio,load_balance_deviation,stuck
+0,-17.157042361755376,50,22.416419744491577,4.0,0.9574468085106383,0.9464285714285714,0.3502849453023439,False
+1,-17.760978294326787,50,21.902140378952026,4.0,0.9375,0.90625,0.3689450250847377,False

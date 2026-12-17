@@ -1,0 +1,131 @@
+========================================
+   BEAM SEARCH METRICS (250 Instances)
+========================================
+Avg Total Reward:       -16.75
+Avg Inference Time (s): 86.152
+Avg Containers Used:    3.13
+Avg Family Unity (FUS): 88.40%
+Avg Family Util (FUR):  62.48%
+Avg Load Deviation:     0.3906
+========================================
+
+========================================
+   DETERMINISTIC SEARCH METRICS (250 Instances)
+========================================
+Avg Total Reward:       -16.74
+Avg Inference Time (s): 21.409
+Avg Containers Used:    3.11
+Avg Family Unity (FUS): 88.29%
+Avg Family Util (FUR):  62.31%
+Avg Load Deviation:     0.3917
+========================================
+
+py test.py --policy_model_path ../saved_models_model1_300epochs/ppo_policy.pth --test_file ../DataGenerator/erbayrak.json --output results_model1_erbayrak.json
+
+PS C:\Users\KRESHNA\Desktop\Program\Skripsi\Proposed_Method_Batched> py test.py --policy_model_path ../saved_models_model1_300epochs/ppo_policy.pth --test_file ../DataGenerator/erbayrak3a.json --output results_model1_erbayrak.json
+py test.py --policy_model_path ../saved_models_model2_300epochs/ppo_policy.pth --test_file ../DataGenerator/erbayrak3a.json --output results_model2_erbayrak.json
+py test.py --policy_model_path ../saved_models_model3_300epochs/ppo_policy.pth --test_file ../DataGenerator/erbayrak3a.json --output results_model3_erbayrak.json
+py test_beam_old.py --policy_model_path ../saved_models_model2_300epochs/ppo_policy.pth --test_file ../DataGenerator/erbayrak3a.json --output results_model2beam_erbayrak.json
+py test.py --policy_model_path C:\Users\KRESHNA\Desktop\Program\Skripsi\Proposed_Method_Batched\saved_models_model4\ppo_policy.pth --test_file ../DataGenerator/erbayrak3a.json --output results_model4_erbayrak.json
+py test_beam_old.py --policy_model_path C:\Users\KRESHNA\Desktop\Program\Skripsi\Proposed_Method_Batched\saved_models_model4\ppo_policy.pth --test_file ../DataGenerator/erbayrak3a.json --output results_model4beam_erbayrak.json
+
+1. model 1 erbayrak
+
+Loaded test instance from ../DataGenerator/erbayrak.json with 16 items.
+=== Test Configuration ===
+Strict Family Mask: True
+phi_cost: 1.0 | phi_fam: 5.0 | phi_bal: 10.0
+==========================
+
+========================================
+      FINAL THESIS METRICS
+========================================
+Total Reward:       -23.93
+Containers Used:    5
+Family Unity (FUS): 61.54%
+Family Util (FUR):  [80.00%, 100.00%, 66.67%, 66.67%, 100.00%]
+Avg. Load Deviation (LBD): 0.3885
+----------------------------------------
+      DETAILED CONTAINER ANALYSIS
+----------------------------------------
+Container 0: CoG=(51.83, 71.38, 59.35) | FUR: 80.0%
+Container 1: CoG=(70.99, 64.17, 43.51) | FUR: 100.0%
+Container 2: CoG=(51.94, 57.22, 31.81) | FUR: 66.7%
+Container 3: CoG=(53.97, 56.92, 40.77) | FUR: 66.7%
+Container 4: CoG=(40.00, 70.00, 45.00) | FUR: 100.0%
+========================================
+
+2.model 2
+Packing results saved to results_model1_erbayrak.json
+Testing running on DirectML GPU: AMD Radeon RX 5500 XT
+Loaded test instance from ../DataGenerator/erbayrak.json with 16 items.
+=== Test Configuration ===
+Strict Family Mask: False
+phi_cost: 1.0 | phi_fam: 5.0 | phi_bal: 10.0
+==========================
+========================================
+      FINAL THESIS METRICS
+========================================
+Total Reward:       -18.81
+Containers Used:    4
+Family Unity (FUS): 61.54%
+Family Util (FUR):  [44.44%, 50.00%, 100.00%, 50.00%]
+Avg. Load Deviation (LBD): 0.3701
+----------------------------------------
+      DETAILED CONTAINER ANALYSIS
+----------------------------------------
+Container 0: CoG=(54.58, 56.80, 43.55) | FUR: 44.4%
+Container 1: CoG=(62.37, 49.42, 51.58) | FUR: 50.0%
+Container 2: CoG=(40.00, 70.00, 45.00) | FUR: 100.0%
+Container 3: CoG=(56.29, 58.71, 31.94) | FUR: 50.0%
+========================================
+
+Packing results saved to results_model2_erbayrak.json
+
+3. model 3
+Testing running on DirectML GPU: AMD Radeon RX 5500 XT
+Loaded test instance from ../DataGenerator/erbayrak.json with 16 items.
+=== Test Configuration ===
+Strict Family Mask: False
+phi_cost: 1.0 | phi_fam: 5.0 | phi_bal: 10.0
+==========================
+
+========================================
+      FINAL THESIS METRICS
+========================================
+Total Reward:       -23.06
+Containers Used:    5
+Family Unity (FUS): 38.46%
+Family Util (FUR):  [57.14%, 50.00%, 33.33%, 100.00%, 100.00%]
+Avg. Load Deviation (LBD): 0.3412
+----------------------------------------
+      DETAILED CONTAINER ANALYSIS
+----------------------------------------
+Container 0: CoG=(55.02, 49.15, 41.12) | FUR: 57.1%
+Container 1: CoG=(55.28, 57.71, 53.62) | FUR: 50.0%
+Container 2: CoG=(50.21, 67.81, 37.60) | FUR: 33.3%
+Container 3: CoG=(40.00, 70.00, 45.00) | FUR: 100.0%
+Container 4: CoG=(50.00, 65.00, 15.00) | FUR: 100.0%
+========================================
+
+Packing results saved to results_model3_erbayrak.json
+
+4. model 2 beam
+
+========================================
+      FINAL THESIS METRICS (BEAM SEARCH)
+========================================
+Total Reward:       -17.88
+Containers Used:    4
+Family Unity (FUS): 61.54%
+Family Util (FUR):  [44.44%, 40.00%, 100.00%, 100.00%]
+Avg. Load Deviation (LBD): 0.3470
+----------------------------------------
+      DETAILED CONTAINER ANALYSIS
+----------------------------------------
+Container 0: CoG=(51.91, 51.65, 45.38) | FUR: 44.4%
+Container 1: CoG=(54.67, 50.45, 52.88) | FUR: 40.0%
+Container 2: CoG=(40.00, 70.00, 45.00) | FUR: 100.0%
+Container 3: CoG=(50.00, 65.00, 15.00) | FUR: 100.0%
+========================================
+

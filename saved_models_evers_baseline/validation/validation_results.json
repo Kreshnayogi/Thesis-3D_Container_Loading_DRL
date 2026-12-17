@@ -1,0 +1,302 @@
+[
+  {
+    "total_reward": -18.035208768122867,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.36070417536245725,
+    "container_cost": 3.3,
+    "family_unity_score": 0.8679638195086854,
+    "family_utilization_ratio": 0.6150564113657093,
+    "load_balance_deviation": 0.3882006452732377,
+    "epoch": 10
+  },
+  {
+    "total_reward": -17.861827463381957,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.35723654926763915,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8700894233734197,
+    "family_utilization_ratio": 0.6001835965355888,
+    "load_balance_deviation": 0.3989032841109755,
+    "epoch": 20
+  },
+  {
+    "total_reward": -17.551051992648315,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3510210398529663,
+    "container_cost": 3.1,
+    "family_unity_score": 0.876569020454312,
+    "family_utilization_ratio": 0.5995022164169924,
+    "load_balance_deviation": 0.40810324492818495,
+    "epoch": 30
+  },
+  {
+    "total_reward": -18.728720039599608,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.37457440079199217,
+    "container_cost": 3.3,
+    "family_unity_score": 0.8614883338472609,
+    "family_utilization_ratio": 0.6024277343793771,
+    "load_balance_deviation": 0.4061373942217914,
+    "epoch": 40
+  },
+  {
+    "total_reward": -18.280108374827577,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3656021674965515,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8614400246685168,
+    "family_utilization_ratio": 0.5854984364022348,
+    "load_balance_deviation": 0.40646876839651497,
+    "epoch": 50
+  },
+  {
+    "total_reward": -17.76911024498291,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.35538220489965816,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8721708294788776,
+    "family_utilization_ratio": 0.5911778003523734,
+    "load_balance_deviation": 0.39667109364059605,
+    "epoch": 60
+  },
+  {
+    "total_reward": -18.408137816661075,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.36816275633322143,
+    "container_cost": 3.3,
+    "family_unity_score": 0.8701860417309076,
+    "family_utilization_ratio": 0.631841506403765,
+    "load_balance_deviation": 0.4025019721150821,
+    "epoch": 70
+  },
+  {
+    "total_reward": -17.899934810870366,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3579986962174072,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8723116455956419,
+    "family_utilization_ratio": 0.6070921239340316,
+    "load_balance_deviation": 0.40124906437113167,
+    "epoch": 80
+  },
+  {
+    "total_reward": -17.341123337023927,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.34682246674047856,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8722170829478877,
+    "family_utilization_ratio": 0.5942776496415754,
+    "load_balance_deviation": 0.3984680994858459,
+    "epoch": 90
+  },
+  {
+    "total_reward": -17.92740852283783,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3585481704567566,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8657395415767294,
+    "family_utilization_ratio": 0.6005413375129889,
+    "load_balance_deviation": 0.3971829395445023,
+    "epoch": 100
+  },
+  {
+    "total_reward": -17.179654878848268,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3435930975769653,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8809631000102784,
+    "family_utilization_ratio": 0.603781819254713,
+    "load_balance_deviation": 0.4002023351682281,
+    "epoch": 110
+  },
+  {
+    "total_reward": -17.398417538874813,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3479683507774963,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8743467982320896,
+    "family_utilization_ratio": 0.5815666025853407,
+    "load_balance_deviation": 0.4016706780442484,
+    "epoch": 120
+  },
+  {
+    "total_reward": -17.531581157916264,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3506316231583252,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8721728851886115,
+    "family_utilization_ratio": 0.5913344488546102,
+    "load_balance_deviation": 0.4041275981330825,
+    "epoch": 130
+  },
+  {
+    "total_reward": -17.39930436062165,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.34798608721243296,
+    "container_cost": 3.1,
+    "family_unity_score": 0.878791242676534,
+    "family_utilization_ratio": 0.5909463334070332,
+    "load_balance_deviation": 0.40300001489299475,
+    "epoch": 140
+  },
+  {
+    "total_reward": -17.6739568655426,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.353479137310852,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8744413608798437,
+    "family_utilization_ratio": 0.6064312325700557,
+    "load_balance_deviation": 0.3956258507924157,
+    "epoch": 150
+  },
+  {
+    "total_reward": -17.066593546145633,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3413318709229126,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8767560900400863,
+    "family_utilization_ratio": 0.58260802289024,
+    "load_balance_deviation": 0.39147502256446653,
+    "epoch": 160
+  },
+  {
+    "total_reward": -17.375057930224607,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.34750115860449216,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8722191386576215,
+    "family_utilization_ratio": 0.5888027333461394,
+    "load_balance_deviation": 0.3978353707519092,
+    "epoch": 170
+  },
+  {
+    "total_reward": -17.30478836941071,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3460957673882141,
+    "container_cost": 3.1,
+    "family_unity_score": 0.876566964744578,
+    "family_utilization_ratio": 0.5941784120388615,
+    "load_balance_deviation": 0.39994599471840153,
+    "epoch": 180
+  },
+  {
+    "total_reward": -17.713126701586916,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3542625340317383,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8722653921266316,
+    "family_utilization_ratio": 0.6052052268991297,
+    "load_balance_deviation": 0.3956103123962742,
+    "epoch": 190
+  },
+  {
+    "total_reward": -17.672024125331113,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.35344048250662236,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8721225203001335,
+    "family_utilization_ratio": 0.5943847050801947,
+    "load_balance_deviation": 0.40864095259964717,
+    "epoch": 200
+  },
+  {
+    "total_reward": -16.882664245837404,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.33765328491674806,
+    "container_cost": 3.0,
+    "family_unity_score": 0.8787429334977901,
+    "family_utilization_ratio": 0.5831828044444596,
+    "load_balance_deviation": 0.4017432858170943,
+    "epoch": 210
+  },
+  {
+    "total_reward": -17.79040810512848,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3558081621025696,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8699465515469216,
+    "family_utilization_ratio": 0.6052301332596977,
+    "load_balance_deviation": 0.39629841170456415,
+    "epoch": 220
+  },
+  {
+    "total_reward": -17.4565481131012,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.34913096226202395,
+    "container_cost": 3.0,
+    "family_unity_score": 0.8742501798746016,
+    "family_utilization_ratio": 0.5917584779588995,
+    "load_balance_deviation": 0.41753940571885256,
+    "epoch": 230
+  },
+  {
+    "total_reward": -18.0404859249527,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.360809718499054,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8766615273923322,
+    "family_utilization_ratio": 0.6035169993650413,
+    "load_balance_deviation": 0.4083416218084908,
+    "epoch": 240
+  },
+  {
+    "total_reward": -17.363985103839113,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3472797020767822,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8811059718367767,
+    "family_utilization_ratio": 0.5886433774136614,
+    "load_balance_deviation": 0.404756263497912,
+    "epoch": 250
+  },
+  {
+    "total_reward": -17.51204077648468,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.35024081552969366,
+    "container_cost": 3.1,
+    "family_unity_score": 0.8700914790831534,
+    "family_utilization_ratio": 0.5865590142720916,
+    "load_balance_deviation": 0.4019123121087717,
+    "epoch": 260
+  },
+  {
+    "total_reward": -17.962483805888365,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.35924967611776737,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8722653921266316,
+    "family_utilization_ratio": 0.5958081439324487,
+    "load_balance_deviation": 0.4041554984634598,
+    "epoch": 270
+  },
+  {
+    "total_reward": -17.232016152613834,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.34464032305227665,
+    "container_cost": 3.0,
+    "family_unity_score": 0.8721708294788776,
+    "family_utilization_ratio": 0.563324947907916,
+    "load_balance_deviation": 0.4083883434153971,
+    "epoch": 280
+  },
+  {
+    "total_reward": -16.940801209681705,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.33881602419363405,
+    "container_cost": 3.0,
+    "family_unity_score": 0.8721708294788776,
+    "family_utilization_ratio": 0.5678496540009698,
+    "load_balance_deviation": 0.3986811858841533,
+    "epoch": 290
+  },
+  {
+    "total_reward": -17.05487081455536,
+    "num_steps": 50.0,
+    "avg_reward_per_step": -0.3410974162911072,
+    "container_cost": 3.2,
+    "family_unity_score": 0.8810576626580326,
+    "family_utilization_ratio": 0.6260847505838835,
+    "load_balance_deviation": 0.3808556764342704,
+    "epoch": 300
+  }
+]
