@@ -1,0 +1,15 @@
+--- Averages over 500 instances --- BEAM
+Average Reward: -16.4761
+Average Inference Time: 79.7749 seconds
+Average Container Cost (Bins): 3.0740
+Average FUS (Family Unity): 0.8868
+Average FUR (Family Util): 0.6258
+Average LBD (Load Balance): 0.3911
+
+--- Averages over 500 instances --- DETERMINISTIC
+Average Reward: -16.6788
+Average Inference Time: 25.7325 seconds
+Average Container Cost (Bins): 3.1200
+Average FUS (Family Unity): 0.8862
+Average FUR (Family Util): 0.6309
+Average LBD (Load Balance): 0.3908

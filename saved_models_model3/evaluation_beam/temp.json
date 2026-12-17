@@ -1,0 +1,24 @@
+[
+  {
+    "instance_id": 0,
+    "total_reward": -15.198960639495848,
+    "num_steps": 50,
+    "inference_time_sec": 92.3124668598175,
+    "container_cost": 3.0,
+    "family_unity_score": 0.9361702127659575,
+    "family_utilization_ratio": 0.8222222222222223,
+    "load_balance_deviation": 0.40177720579974435,
+    "stuck": false
+  },
+  {
+    "instance_id": 1,
+    "total_reward": -14.770260406448363,
+    "num_steps": 50,
+    "inference_time_sec": 101.51469230651855,
+    "container_cost": 3.0,
+    "family_unity_score": 0.9166666666666666,
+    "family_utilization_ratio": 0.6883780332056194,
+    "load_balance_deviation": 0.392236119241069,
+    "stuck": false
+  }
+]
