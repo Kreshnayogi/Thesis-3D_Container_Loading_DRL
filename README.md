@@ -1,6 +1,6 @@
 # Curriculum-Guided Deep RL for 3D Multi-Container Loading (Family Unity & Load Balancing)
 
-An undergraduate thesis framework (Universitas Gadjah Mada, 2026) extending Transformer-based Deep Reinforcement Learning for the **3D Homogeneous Multi-Container Loading Problem (3D-HMCLP)** in first-mile logistics. Built on **PyTorch**, **Gymnasium**, and **Numba**, it integrates **Family Unity** (order consolidation) and **3D Load Balancing** alongside strict geometric and **3-point vertical base support** constraints using **Relational Action Masking** and a **5-Phase State-Complexity Curriculum** trained with **PPO**.
+An undergraduate thesis framework (Universitas Gadjah Mada, 2026) extending Transformer-based Deep Reinforcement Learning for **multi-container logistics packing**—formally the **3D Homogeneous Multi-Container Loading Problem (3D-HMCLP)** in first-mile supply chains. Moving beyond pure space utilization, it is built with **PyTorch**, **Gymnasium**, and **Numba** to jointly handle **Family Unity** (keeping items from the same customer order or product family together) and **3D Center of Gravity load balancing** alongside strict weight limits and **3-point vertical base support**, using **Relational Action Masking** and a **5-Phase State-Complexity Curriculum** trained with **PPO**.
 
 ![3D Packing Visualization Comparison](new_diagram/visualize_grid_uniform_preview.jpg)
 *Zero-shot packing comparison on a representative 100-item, 5-family uniform instance across 6 containers (color = product family). Unmasked models mix families to chase density (25–80% FUR), whereas hard-masked models (Models 2 & 4) form clean monochromatic family blocks up to 100% FUR.*
@@ -47,7 +47,7 @@ Evaluated zero-shot on **20 modular Physical Internet instances** (`20×20×20`,
 | ![Uniform LBD](new_diagram/sec63_fig3_uniform_lbd.png) | ![Policy Loss](new_diagram/sec61_fig2_policy_loss.png) |
 
 **Key Takeaways:**
-- **Soft scalar penalties alone fail:** Models 1 and 3 absorb the mixing penalty to stay dense (~65% FUR overall, dropping below `50%` at 5 families), behaving almost identically to the pure geometric Evers Baseline.
+- **Soft scalar penalties alone fail:** Models 1 and 3 absorb the mixing penalty to stay dense (~65% FUR overall, dropping to ~50% at 5 families—with Evers Baseline at `48.88%`), behaving almost identically to the pure geometric Evers Baseline.
 - **Density vs. cohesion trade-off (with a load-balance bonus):** Hard masking trades `+0.40` to `+0.65` containers on `N = 100` for `+20%` to `+25%` higher FUR, and spreading boxes flatter across containers organically lowers (improves) 3D Center of Gravity deviation compared to taller unmasked stacks.
 - **Tunable operational profiles & smoother training:** Model 4 maintains **`86.89%` FUR** even at 5 families while avoiding Model 2's massive early policy-loss spike at `N = 50`; operators can choose **Model 2** for balanced fleet cost + lowest LBD, or **Model 4** for peak shipment consolidation.
 
